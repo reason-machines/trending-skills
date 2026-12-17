@@ -31,18 +31,22 @@ Firecracker snapshot ──► mmap(MAP_PRIVATE) ──► KVM VM + restored CPU
 
 ## Installation
 
+The SDKs are not published to a package registry; install them from the repository. The `zeroboot` name on PyPI is a third-party placeholder, not this SDK, so don't `pip install zeroboot`.
+
 ### Python SDK
 
 ```bash
-pip install zeroboot
+git clone https://github.com/zerobootdev/zeroboot
+pip install ./zeroboot/sdk/python
 ```
 
 ### Node/TypeScript SDK
 
 ```bash
-npm install @zeroboot/sdk
-# or
-pnpm add @zeroboot/sdk
+git clone https://github.com/zerobootdev/zeroboot
+cd zeroboot/sdk/node && npm install && npm run build && npm pack
+# then, in your project
+npm install /path/to/zeroboot/sdk/node/zeroboot-sdk-0.1.0.tgz
 ```
 
 ## Authentication
