@@ -335,8 +335,9 @@ rl:
 ### MinT
 
 ```bash
-# Install MinT compatibility layer separately
-pip install metaclaw-mint
+# Install the MinT compatibility package separately (MetaClaw's README names mindlab-toolkit).
+# Don't install "metaclaw-mint" from PyPI: that name is an unrelated placeholder.
+pip install mindlab-toolkit
 ```
 
 ```yaml

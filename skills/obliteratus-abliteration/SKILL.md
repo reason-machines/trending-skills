@@ -22,19 +22,19 @@ OBLITERATUS is an open-source toolkit for identifying and surgically removing re
 
 ## Installation
 
+OBLITERATUS installs from its repository. The `obliteratus` name on PyPI is not this project (it is a third-party placeholder), so don't `pip install obliteratus`.
+
 ```bash
-# Core install
-pip install obliteratus
-
-# With Gradio UI support
-pip install "obliteratus[spaces]"
-
-# With all optional analysis modules
-pip install "obliteratus[full]"
-
-# From source (latest)
 git clone https://github.com/elder-plinius/OBLITERATUS
 cd OBLITERATUS
+
+# Core install
+pip install -e .
+
+# With Gradio UI support
+pip install -e ".[spaces]"
+
+# With all optional analysis modules
 pip install -e ".[full]"
 ```
 
@@ -429,7 +429,8 @@ huggingface-cli login
 
 **Gradio UI won't start**
 ```bash
-pip install "obliteratus[spaces]"
+# From the OBLITERATUS checkout
+pip install -e ".[spaces]"
 # Check port availability
 obliteratus ui --port 7861
 ```

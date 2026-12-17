@@ -541,7 +541,7 @@ k-skill-setup  # 다시 실행하여 secrets 등록
 npm install -g hwp.js
 
 # Python 백엔드 사용 시
-pip install python-hwp
+pip install pyhwp  # PyPI의 "python-hwp"는 pyhwp가 아닙니다
 
 # Windows에서 한컴 앱 직접 제어 시
 k-skill hwp convert doc.hwp --use-native
